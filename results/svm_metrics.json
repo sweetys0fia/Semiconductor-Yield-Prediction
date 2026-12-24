@@ -1,0 +1,40 @@
+{
+  "strategy": "class_weight",
+  "params": {
+    "svm__C": 0.1,
+    "svm__gamma": "scale",
+    "svm__kernel": "rbf"
+  },
+  "cv_fail_f1": 0.21346342373089716,
+  "smote_implementation": "built-in fallback",
+  "metrics": {
+    "train": {
+      "accuracy": 0.8531524341580208,
+      "balanced_accuracy": 0.8262228400782617,
+      "fail_precision": 0.2832618025751073,
+      "fail_recall": 0.7951807228915663,
+      "fail_f1": 0.4177215189873418,
+      "roc_auc": 0.9234785295026259,
+      "average_precision": 0.60808444529652
+    },
+    "test": {
+      "accuracy": 0.8057324840764332,
+      "balanced_accuracy": 0.6306679668454412,
+      "fail_precision": 0.15517241379310345,
+      "fail_recall": 0.42857142857142855,
+      "fail_f1": 0.22784810126582278,
+      "roc_auc": 0.6912075410368925,
+      "average_precision": 0.14659019792983113
+    }
+  },
+  "confusion_matrix": [
+    [
+      244,
+      49
+    ],
+    [
+      12,
+      9
+    ]
+  ]
+}
