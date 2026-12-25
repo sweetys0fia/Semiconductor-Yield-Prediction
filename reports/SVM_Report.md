@@ -10,13 +10,13 @@ Input: Member 2's `cleaned_signal_data.csv` with 1,567 rows, 440 sensor features
 4. Three imbalance strategies were compared: none, `class_weight='balanced'` and SMOTE (training folds only; 1,170 samples per class on the full training set).
 5. `GridSearchCV` with 5-fold `StratifiedKFold` searched linear (C = 0.001 to 1) and RBF kernels (C = 0.1 to 100; gamma = scale, 0.0001, 0.001, 0.01). Selection used Fail-class F1.
 
-The SMOTE results below come from a built-in SMOTE (k = 5) written in the notebook, because `imbalanced-learn` was unavailable where it was run. With the library installed, the notebook uses its `SMOTE` and `Pipeline`.
+The SMOTE results reported below were obtained using the `SMOTE` implementation from the `imbalanced-learn` library. The library was available in the notebook environment, and SMOTE was applied through an `ImbPipeline` to handle class imbalance during model training and cross-validation. The default value of k-neighbors was 5.
 
 ## 3. Cross-validation results
 | Strategy (best setting) | Fail F1 | Fail recall | Fail precision |
 |---|---|---|---|
 | Balanced weights, RBF, C=0.1, gamma=scale | **0.213** | 0.374 | 0.150 |
-| SMOTE, RBF, C=10, gamma=0.0001 | 0.188 | 0.299 | 0.140 |
+| SMOTE, RBF, C=1, gamma=0.001 | 0.182 | 0.299 | 0.140 |
 | None, linear, C=1 | 0.177 | 0.252 | 0.139 |
 
 The differences are within fold-to-fold variation, so no strategy is clearly superior.
@@ -49,4 +49,4 @@ The SVM detects some failures, but it is not reliable enough for production scre
 - Future work: test Member 4's reduced features or PCA inside the pipeline, and tune the decision threshold using cross-validation.
 
 ## 7. Saved model
-`models/svm_pipeline.joblib` holds the fitted imputer, scaler and SVM. It expects the same 440 columns, without `Time`. It was created with scikit-learn 1.9.1.
+`models/svm_pipeline.joblib` holds the fitted imputer, scaler and SVM. It expects the same 440 columns, without `Time`. It was created with scikit-learn 1.6.1.
