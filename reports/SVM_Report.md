@@ -16,7 +16,7 @@ The SMOTE results reported below were obtained using the `SMOTE` implementation 
 | Strategy (best setting) | Fail F1 | Fail recall | Fail precision |
 |---|---|---|---|
 | Balanced weights, RBF, C=0.1, gamma=scale | **0.213** | 0.374 | 0.150 |
-| SMOTE, RBF, C=1, gamma=0.001 | 0.182 | 0.299 | 0.140 |
+| SMOTE, RBF, C=1, gamma=0.001 | 0.182 | 0.180 | 0.201 |
 | None, linear, C=1 | 0.177 | 0.252 | 0.139 |
 
 The differences are within fold-to-fold variation, so no strategy is clearly superior.
