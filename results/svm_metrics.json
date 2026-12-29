@@ -1,16 +1,40 @@
 {
-    "selected_model": "Class Weight SVM",
-    "best_parameters": {
-        "svm__C": 0.1,
-        "svm__gamma": "scale"
+  "strategy": "class_weight",
+  "params": {
+    "svm__C": 1,
+    "svm__gamma": 0.0001,
+    "svm__kernel": "rbf"
+  },
+  "cv_fail_f1": 0.2700193923723336,
+  "smote_implementation": "imbalanced-learn",
+  "metrics": {
+    "train": {
+      "accuracy": 0.8481675392670157,
+      "balanced_accuracy": 0.7603012848914488,
+      "fail_precision": 0.2962962962962963,
+      "fail_recall": 0.6557377049180327,
+      "fail_f1": 0.40816326530612246,
+      "roc_auc": 0.8731665228645384,
+      "average_precision": 0.44948913437883176
     },
-    "best_cv_f1": 0.21346342373089716,
-    "test_metrics": {
-        "Accuracy": 0.8057324840764332,
-        "Balanced Accuracy": 0.6306679668454412,
-        "FAIL Precision": 0.15517241379310345,
-        "FAIL Recall": 0.42857142857142855,
-        "FAIL F1": 0.22784810126582278
-    },
-    "sklearn_version": "1.9.1"
+    "test": {
+      "accuracy": 0.8010471204188482,
+      "balanced_accuracy": 0.6481060606060607,
+      "fail_precision": 0.1891891891891892,
+      "fail_recall": 0.4666666666666667,
+      "fail_f1": 0.2692307692307692,
+      "roc_auc": 0.718939393939394,
+      "average_precision": 0.159306046388217
+    }
+  },
+  "confusion_matrix": [
+    [
+      146,
+      30
+    ],
+    [
+      8,
+      7
+    ]
+  ]
 }
