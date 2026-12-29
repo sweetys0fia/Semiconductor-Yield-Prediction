@@ -1,0 +1,16 @@
+{
+    "selected_model": "Class Weight SVM",
+    "best_parameters": {
+        "svm__C": 0.1,
+        "svm__gamma": "scale"
+    },
+    "best_cv_f1": 0.21346342373089716,
+    "test_metrics": {
+        "Accuracy": 0.8057324840764332,
+        "Balanced Accuracy": 0.6306679668454412,
+        "FAIL Precision": 0.15517241379310345,
+        "FAIL Recall": 0.42857142857142855,
+        "FAIL F1": 0.22784810126582278
+    },
+    "sklearn_version": "1.9.1"
+}
